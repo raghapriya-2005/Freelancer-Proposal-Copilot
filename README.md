@@ -1,4 +1,4 @@
-# AI-Powered Freelancer Proposal Copilot
+# Freelancer Proposal Copilot
 
 A Streamlit application that compares a resume with a job description, identifies matching and missing skills, and generates an AI-powered freelancer proposal using the Groq API.
 
@@ -57,3 +57,5 @@ Change it in the code if required.
 ## TO-DO
 
 1. pass pdf files instead of txt files
+2. make job description  optional upload as text file
+3. make ui better with react frameworks and backend with flask
