@@ -1,0 +1,28 @@
+We are looking for an entry-level Software Developer to join our team.
+
+Requirements:
+Java
+Python
+SQL
+HTML
+CSS
+JavaScript
+Git
+Problem Solving
+Communication
+Teamwork
+
+Responsibilities:
+Develop and maintain software applications.
+Write clean and efficient code.
+Work with Java and Python programming languages.
+Work with SQL databases.
+Develop web applications using HTML, CSS, and JavaScript.
+Use Git for version control.
+Debug and fix software issues.
+Work with team members to complete projects.
+Learn new technologies and improve technical skills.
+
+Qualification:
+Bachelor's degree in Computer Science or a related field.
+Freshers and recent graduates are welcome to apply.

@@ -1,0 +1,33 @@
+Ragha Priya
+
+Education:
+Bachelor of Engineering in Computer Science and Engineering
+
+Technical Skills:
+Java
+Python
+C
+SQL
+HTML
+CSS
+JavaScript
+Git
+Streamlit
+
+Projects:
+Freelancer Proposal Copilot - Built an AI-powered application using Python, Streamlit, and Groq API to analyze resumes and generate freelancer proposals.
+
+Weather Application - Developed a weather application using React and OpenWeather API to display real-time weather information.
+
+Student Record Management System - Developed a CRUD application using Python and FastAPI to manage student records.
+
+Soft Skills:
+Communication
+Teamwork
+Time Management
+Problem Solving
+Adaptability
+Quick Learning
+
+Career Goal:
+To start my career as a Software Engineer and improve my technical skills by gaining real-world industry experience.
